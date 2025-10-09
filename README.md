@@ -46,7 +46,7 @@ Installation (Contribution Setup)
 
     Clone the Repository:
 
-    git clone [https://github.com/YourUsername/Nomina.git](https://github.com/YourUsername/Nomina.git)
+    git clone [https://github.com/YourUsername/Name.git](https://github.com/YourUsername/Nomina.git)
     cd Nomina
 
     Locate the Data File:
